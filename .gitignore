@@ -1,0 +1,13 @@
+# Environment
+.env
+.venv/
+venv/
+__pycache__/
+*.pyc
+
+# Session outputs
+session_*.json
+
+# OS
+.DS_Store
+Thumbs.db
